@@ -22,8 +22,8 @@ const CARDS = [
   "Meri badmash gunnu",
   "Meri Gusse walli gunnu",
   "Meri cutie gunnu",
-  "meri billlu walli gunnu",
-  "Sirf or sirf merii gunnu!",
+  "Meri billi jaise chashme wali gunnu",
+  "Sabse pyaaari merii gunnu!",
   "Rani saiba ko meri taraf se bahuuut saara",
   "Happy Birthday",
 ];
