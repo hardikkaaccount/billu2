@@ -10,7 +10,7 @@ export function PasswordGate({ onUnlock }: { onUnlock: () => void }) {
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (value.trim().toLowerCase() === "billu") {
+    if (value.trim().toLowerCase() === "gunnu") {
       setError("");
       setLeaving(true);
       setTimeout(onUnlock, 550);

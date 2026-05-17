@@ -204,7 +204,7 @@ function PasswordGate({ onUnlock }) {
   const [leaving, setLeaving] = reactExports.useState(false);
   const submit = (e) => {
     e.preventDefault();
-    if (value.trim().toLowerCase() === "billu") {
+    if (value.trim().toLowerCase() === "gunnu") {
       setError("");
       setLeaving(true);
       setTimeout(onUnlock, 550);
