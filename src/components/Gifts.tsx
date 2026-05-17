@@ -3,7 +3,6 @@ import { ChevronRight, Gift, Lock } from "lucide-react";
 
 // Import gift images
 import amazonGift from "../assets/amazon.jpeg";
-import memory1 from "../assets/memory/IMG_20250608_161050_820.jpg";
 import memory2 from "../assets/memory/IMG_20250608_161239_935.jpg";
 import memory3 from "../assets/memory/IMG_20250911_230508.jpg";
 import memory4 from "../assets/memory/IMG_20251114_180339_855.jpg";
@@ -116,7 +115,7 @@ function Scratch({ revealed, onReveal, img, ribbon, title, locked }: { revealed:
 }
 
 export function Gifts({ onFinish, onBack }: { onFinish: () => void; onBack: () => void }) {
-  const [revealed, setRevealed] = useState<boolean[]>(Array(6).fill(false));
+  const [revealed, setRevealed] = useState<boolean[]>(Array(5).fill(false));
   const reveal = (i: number) => setRevealed((r) => r.map((v, k) => (k === i ? true : v)));
   const allDone = revealed.every(Boolean);
 
@@ -151,7 +150,7 @@ export function Gifts({ onFinish, onBack }: { onFinish: () => void; onBack: () =
             className="flex-1 py-3 rounded-full text-primary-foreground disabled:opacity-50 active:scale-[0.98] transition flex items-center justify-center gap-1"
             style={{ background: "linear-gradient(135deg, oklch(0.78 0.14 10), oklch(0.72 0.14 340))" }}
           >
-            {allDone ? "Continue" : `${revealed.filter(Boolean).length}/6 opened`} <ChevronRight className="w-4 h-4" />
+            {allDone ? "Continue" : `${revealed.filter(Boolean).length}/5 opened`} <ChevronRight className="w-4 h-4" />
           </button>
         </div>
       </div>
